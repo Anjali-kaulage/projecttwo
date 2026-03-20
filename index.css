@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 80% 95%;
+    --foreground: 340 60% 30%;
+
+    --card: 210 70% 97%;
+    --card-foreground: 340 60% 30%;
+
+    --popover: 210 70% 97%;
+    --popover-foreground: 340 60% 30%;
+
+    --primary: 340 65% 55%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 60% 60%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 210 40% 90%;
+    --muted-foreground: 340 30% 45%;
+
+    --accent: 280 50% 60%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 210 30% 85%;
+    --input: 210 30% 85%;
+    --ring: 340 65% 55%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 210 70% 96%;
+    --sidebar-foreground: 340 60% 30%;
+    --sidebar-primary: 340 65% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 210 40% 90%;
+    --sidebar-accent-foreground: 340 60% 30%;
+    --sidebar-border: 210 30% 85%;
+    --sidebar-ring: 340 65% 55%;
+
+    --warm-pink: 340 70% 65%;
+    --warm-pink-foreground: 0 0% 100%;
+    --soft-blue: 210 60% 70%;
+    --soft-blue-foreground: 0 0% 100%;
+    --soft-green: 150 40% 55%;
+    --soft-green-foreground: 0 0% 100%;
+  }
+
+  .dark {
+    --background: 220 40% 10%;
+    --foreground: 340 50% 85%;
+
+    --card: 220 35% 14%;
+    --card-foreground: 340 50% 85%;
+
+    --popover: 220 35% 14%;
+    --popover-foreground: 340 50% 85%;
+
+    --primary: 340 60% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 50% 50%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 220 30% 18%;
+    --muted-foreground: 340 30% 60%;
+
+    --accent: 280 45% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 40%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 30% 22%;
+    --input: 220 30% 22%;
+    --ring: 340 60% 50%;
+
+    --sidebar-background: 220 35% 12%;
+    --sidebar-foreground: 340 50% 85%;
+    --sidebar-primary: 340 60% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 30% 18%;
+    --sidebar-accent-foreground: 340 50% 85%;
+    --sidebar-border: 220 30% 22%;
+    --sidebar-ring: 340 60% 50%;
+
+    --warm-pink: 340 60% 55%;
+    --warm-pink-foreground: 0 0% 100%;
+    --soft-blue: 210 50% 55%;
+    --soft-blue-foreground: 0 0% 100%;
+    --soft-green: 150 35% 45%;
+    --soft-green-foreground: 0 0% 100%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Nunito', sans-serif;
+  }
+}
